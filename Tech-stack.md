@@ -8,3 +8,4 @@ Welcome to the Hackathon wiki!
 * Protocol Buffer
 * Microsoft Azure
 * Ionic
+* Hasura
