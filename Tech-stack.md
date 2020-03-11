@@ -10,3 +10,4 @@ Welcome to the Hackathon wiki!
 * Ionic
 * [Hasura](https://hasura.io/)
 * [Ballerina](https://ballerina.io/)
+* NLP
